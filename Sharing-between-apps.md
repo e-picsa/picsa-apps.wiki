@@ -16,3 +16,16 @@ Styles cannot be picked up in this way, and instead need to be included in the `
               "libs/scss/_index.scss"
             ],
 ```
+
+Assets can also be shared from the `libs/assets` folder by including the glob in `angular.json`:
+```
+"assets": [
+  "apps/.../src/favicon.ico",
+  "apps/.../src/assets",
+  {
+    "glob": "**/*",
+    "input": "./libs/assets/",
+    "output": "./assets"
+  }
+]
+```
