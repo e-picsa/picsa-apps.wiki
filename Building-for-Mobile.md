@@ -4,3 +4,8 @@ See documentation about ionic multi-apps here: https://ionicframework.com/docs/c
 See documentation about adding ionic here: https://ionicframework.com/docs/cli/configuration#adding-an-app
 
 Undocumented process includes a number of changes to `angular.json`, adding `global.scss` and `src/global.scss` (expected by ionic build scripts) and changes to `index.html` to reflect boilerplate code (mostly head/meta)
+
+Some of the process may/may not be done in steps outlined here: https://medium.com/@haleminh27/ionic-4-nestjs-nx-monorepo-dream-come-true-a7eb4c01a646#1fb8
+(will likely need to check angular.json updated correctly)
+
+Note, if configured correctly all commands should still be run from the top level (with specified configurations and default projects)
