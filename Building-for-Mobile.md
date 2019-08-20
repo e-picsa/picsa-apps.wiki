@@ -1,3 +1,28 @@
+## Instructions
+It will require `ionic` and `cordova` installed globally
+```
+npm i -g ionic cordova
+```
+
+### Build code
+```
+npm run build extension-toolkit
+```
+or for production build
+```
+npm run build:extension
+```
+### Change working directory
+```
+cd apps/extension-toolkit
+```
+### Run on device
+```
+cordova run android
+```
+
+## Notes
+
 Build is handled via ionic/cordova. Whilst there is some support for monorepo-style applications, it is still a partly manual process.
 
 See documentation about ionic multi-apps here: https://ionicframework.com/docs/cli/configuration#multi-app-projects
