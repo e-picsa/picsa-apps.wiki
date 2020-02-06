@@ -1,8 +1,13 @@
 ## Instructions
-It will require `ionic` and `cordova` installed globally
+
+### Install global dependencies
 ```
-npm i -g ionic cordova
+npm i -g ionic cordova @sentry/cli
 ```
+
+### If using windows, ensure a linux subsystem (e.g. debian) is installed, and jarsigner
+https://www.microsoft.com/store/productId/9MSVKQC78PK6
+https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-debian-8
 
 ### Build code
 ```
